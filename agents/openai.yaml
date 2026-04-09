@@ -1,0 +1,8 @@
+interface:
+  display_name: "China Stock Analysis"
+  short_description: "Analyze A-shares, HK stocks, and ADRs"
+  brand_color: "#C0392B"
+  default_prompt: "Use $china-stock-analysis to evaluate a Chinese stock with a clear thesis, valuation view, and risk checklist."
+
+policy:
+  allow_implicit_invocation: true
